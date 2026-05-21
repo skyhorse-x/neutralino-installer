@@ -1,0 +1,56 @@
+{
+  "name": "neutralino-installer",
+  "version": "1.0.0",
+  "description": "跨平台桌面应用打包工具 - 一键打包 macOS/Windows/Linux 安装包",
+  "keywords": [
+    "neutralino",
+    "packager",
+    "builder",
+    "desktop-app",
+    "cross-platform",
+    "macos",
+    "windows",
+    "linux",
+    "dmg",
+    "exe",
+    "appimage"
+  ],
+  "author": "skyhorse-x <skyhorse-x@github.com>",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "neu-installer": "./bin/neu-installer.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "src/"
+  ],
+  "scripts": {
+    "start": "node bin/neu-installer.js",
+    "test": "node bin/neu-installer.js --help"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": [
+    "darwin",
+    "win32",
+    "linux"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xixi2026/neutralino-installer.git"
+  },
+  "homepage": "https://github.com/xixi2026/neutralino-installer#readme",
+  "bugs": {
+    "url": "https://github.com/xixi2026/neutralino-installer/issues"
+  }
+}

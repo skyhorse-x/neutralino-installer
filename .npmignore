@@ -1,0 +1,35 @@
+# 测试文件
+test/
+tests/
+*.test.js
+*.spec.js
+
+# 开发文件
+.dev/
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# 构建输出（发布时不需要）
+dist/
+build/
+
+# 文档示例
+examples/
+demos/
+
+# 其他
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.env
+.env.local
+.env.*.local
+
+# TypeScript
+*.ts
+!*.d.ts
+tsconfig.json
