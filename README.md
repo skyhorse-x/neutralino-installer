@@ -1,10 +1,10 @@
-# neu-builder
+# neutralino-installer
 
 跨平台桌面应用打包工具，一键打包 Neutralino 项目为 macOS/Windows/Linux 安装包。
 
-[![npm version](https://img.shields.io/npm/v/neu-builder.svg)](https://www.npmjs.com/package/neu-builder)
-[![npm downloads](https://img.shields.io/npm/dm/neu-builder)](https://www.npmjs.com/package/neu-builder)
-[![license](https://img.shields.io/npm/l/neu-builder)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/neutralino-installer.svg)](https://www.npmjs.com/package/neutralino-installer)
+[![npm downloads](https://img.shields.io/npm/dm/neutralino-installer)](https://www.npmjs.com/package/neutralino-installer)
+[![license](https://img.shields.io/npm/l/neutralino-installer)](LICENSE)
 
 ## 特性
 
@@ -27,7 +27,7 @@ dist/packages/
 ## 安装
 
 ```bash
-npm install -g neu-builder
+npm install -g neutralino-installer
 ```
 
 ## 使用
@@ -35,9 +35,9 @@ npm install -g neu-builder
 在 Neutralino 项目根目录运行：
 
 ```bash
-neu-builder          # 打包所有平台
-neu-builder clean    # 清理输出目录
-neu-builder --help
+neu-installer          # 打包所有平台
+neu-installer clean    # 清理输出目录
+neu-installer --help
 ```
 
 也可以作为项目脚本：
@@ -45,8 +45,8 @@ neu-builder --help
 ```json
 {
   "scripts": {
-    "pack": "neu-builder",
-    "pack:clean": "neu-builder clean"
+    "pack": "neu-installer",
+    "pack:clean": "neu-installer clean"
   }
 }
 ```
@@ -54,7 +54,7 @@ neu-builder --help
 或作为库调用：
 
 ```js
-import { build, buildMac, buildWin, buildLinux, getConfig } from 'neu-builder';
+import { build, buildMac, buildWin, buildLinux, getConfig } from 'neutralino-installer';
 
 const cfg = getConfig();
 build();
